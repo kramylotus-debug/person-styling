@@ -1,0 +1,261 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ==========================
+   BODY
+========================== */
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#ede3e3;
+    color:#333;
+    line-height:1.7;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header{
+    background:#121212;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    font-size:38px;
+    margin-bottom:10px;
+    letter-spacing:2px;
+}
+
+header p{
+    color:#ddd;
+}
+
+/* ==========================
+   NAVIGATION
+========================== */
+
+nav{
+    margin-top:15px;
+}
+
+nav ul{
+    list-style:none;
+}
+
+nav ul li{
+    display:inline-block;
+    margin:0 18px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:gold;
+}
+
+/* ==========================
+   SECTIONS
+========================== */
+
+section{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+h2{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+h3{
+    margin-bottom:15px;
+}
+
+p{
+    margin-bottom:20px;
+}
+
+/* ==========================
+   HERO IMAGE
+========================== */
+
+.hero-image{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+    margin-bottom:30px;
+}
+
+/* ==========================
+   NORMAL IMAGES
+========================== */
+
+img{
+    width:100%;
+    border-radius:12px;
+    transition:.4s;
+}
+
+img:hover{
+    transform:scale(1.04);
+}
+
+/* ==========================
+   IMAGE GALLERY
+========================== */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    margin-top:30px;
+}
+
+.gallery img{
+    height:350px;
+    object-fit:cover;
+    box-shadow:0 5px 18px rgba(0,0,0,.15);
+}
+
+.gallery img:hover{
+    box-shadow:0 12px 25px rgba(0,0,0,.3);
+}
+
+/* ==========================
+   PORTFOLIO CARDS
+========================== */
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 18px rgba(0,0,0,.15);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    height:350px;
+    object-fit:cover;
+}
+
+.card h3{
+    text-align:center;
+    padding-top:15px;
+}
+
+.card p{
+    padding:0 20px 20px;
+    text-align:center;
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+button{
+    background:black;
+    color:white;
+    border:none;
+    padding:14px 35px;
+    border-radius:30px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:gold;
+    color:black;
+    transform:scale(1.05);
+}
+
+/* ==========================
+   FORMS
+========================== */
+
+form{
+    max-width:600px;
+    margin:auto;
+}
+
+input,
+textarea,
+select{
+    width:100%;
+    padding:12px;
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+}
+
+textarea{
+    resize:vertical;
+    min-height:150px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+header h1{
+    font-size:28px;
+}
+
+nav ul li{
+    display:block;
+    margin:10px 0;
+}
+
+.hero-image{
+    height:300px;
+}
+
+.gallery img,
+.card img{
+    height:250px;
+}
+
+section{
+    padding:40px 15px;
+}
+
+}
